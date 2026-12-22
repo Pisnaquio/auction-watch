@@ -19,6 +19,6 @@ class FrozenDict[Value](dict[str, Value]):
 
     __setitem__ = __delitem__ = clear = pop = popitem = setdefault = update = _immutable
 
-    def __ior__(self, other: object) -> FrozenDict[Value]:  # type: ignore[override,misc]
+    def __ior__(self, other: object) -> FrozenDict[Value]:  # type: ignore[override]
         self._immutable(other)
         return self
